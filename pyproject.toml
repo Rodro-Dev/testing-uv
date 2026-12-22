@@ -1,7 +1,7 @@
 [project]
 name = "prueba-uv"
 version = "0.1.0"
-description = "Add your description here"
+description = "testing uv tool for python"
 readme = "README.md"
 requires-python = ">=3.13.18"
 dependencies = [
